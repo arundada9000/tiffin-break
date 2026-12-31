@@ -9,16 +9,19 @@ Nobody asked for any of these. They are all free, none of them wants an account,
 | Play | The question it started from |
 | --- | --- |
 | [Easy Lights Out](#easy-lights-out) | What is left to rebuild in a puzzle from 1995? |
+| [PathPilot](#pathpilot) | Where does `../../` actually go? |
 | [Easy Minesweeper](#easy-minesweeper) | What does a minesweeper with a teacher look like? |
 
 **Tools**
 
 | Open | The question it started from |
 | --- | --- |
-| [DoTo](#doto) | Can a to-do list understand what you mean? |
-| [Sajilo Quiz](#sajilo-quiz) | How do you run a live quiz with no connection in the hall? |
-| [ProjectShelf](#projectshelf) | Where did I put that repo from March? |
 | [MakeSense](#makesense) | Will this business idea lose money? |
+| [Sajilo Quiz](#sajilo-quiz) | How do you run a live quiz with no connection in the hall? |
+| [SajiloQR](#sajiloqr) | Can a QR code look like it is from Palpa? |
+| [DoTo](#doto) | Can a to-do list understand what you mean? |
+| [EasyStack](#easystack) | What is a stack, really? |
+| [ProjectShelf](#projectshelf) | Where did I put that repo from March? |
 | [Loksewa Tayaari](#loksewa-tayaari) | How do you train for an exam that takes marks away? |
 
 ---
@@ -41,6 +44,27 @@ The board is an apartment block at night. Every light is a window with somebody 
 
 ---
 
+## PathPilot
+
+**Q. Where does `../../` actually go?**
+
+Type a file path and a paper plane flies it. Get it wrong and the plane lands in the wrong folder, which is how the rest of us learned too, only with broken images. 36 levels, a map everybody shares for a day, and broken links to repair in real code.
+
+![A level, with the typed path drawn as a dashed line over the folders](images/pathpilot-level.webp)
+
+<p>
+<img src="images/pathpilot-school.webp" width="70%" alt="Flight School, levels drawn as manila folders in drawers">
+<img src="images/pathpilot-phone.webp" width="20%" alt="A level on a phone">
+</p>
+
+**The hard part.** Being as strict as a real computer. The first version let you walk through a file as if it was a folder, and its hints once suggested `../undefined`. Now paths follow the Linux and macOS rules, down to `/..` and capital letters, and a test checks that every level can be solved.
+
+- **My part:** frontend and UI/UX design. The first version was built with Sunil Paudyal
+- **Built with:** Next.js, TypeScript, plain CSS, Web Audio
+- **See it:** [play](https://learn-folder-structure.vercel.app) · [full working](https://arundada9000.vercel.app/work/folder-structure-game)
+
+---
+
 ## Easy Minesweeper
 
 **Q. What does a minesweeper with a teacher look like?**
@@ -59,6 +83,69 @@ The mines are asleep under a quilt. Wake one, and the game goes back to the mome
 - **My part:** frontend and UI/UX design, on my own project
 - **Built with:** Next.js, TypeScript, Zustand, Motion, Web Audio
 - **See it:** [play](https://easyminesweeper.vercel.app) · [full working](https://arundada9000.vercel.app/work/easy-minesweeper)
+
+---
+
+## MakeSense
+
+**Q. Will this business idea lose money?**
+
+Start with a tea shop. Move the price, the cups and the rent, and it tells you which month pays you back. Then do your own idea, with loans, tax and a salary for yourself. There are 18 calculators for smaller questions, and nothing you type leaves your device.
+
+![The front page, a tea shop with sliders for price, cups and rent](images/makesense-landing.webp)
+
+<p>
+<img src="images/makesense-dashboard.webp" width="70%" alt="The dashboard, which says it pays you back in month 7">
+<img src="images/makesense-phone.webp" width="20%" alt="The same dashboard on a phone">
+</p>
+
+**The hard part.** Checking my own sums. While rebuilding it I found that marketing was never taken out of profit, one-time costs were charged every month, and the built-in scenarios changed nothing. It all looked fine, which is the scary part. Now there is one model every screen reads from, decimal arithmetic all the way through, and tests on the sums.
+
+- **My part:** frontend and UI/UX design, on my own project
+- **Built with:** Next.js, TypeScript, Zustand, Dexie, decimal.js
+- **See it:** [count something](https://makesensebusiness.vercel.app) · [full working](https://arundada9000.vercel.app/work/makesense)
+
+---
+
+## Sajilo Quiz
+
+**Q. How do you run a live quiz with no connection in the hall?**
+
+The whole quiz night runs from one laptop. Teams call a number, you open the card, somebody buzzes, you give the points. After the first visit it never asks for the internet again.
+
+![The question board, thirty number cards on a green cloth](images/quiz-board.webp)
+
+<p>
+<img src="images/quiz-buzzers.webp" width="48%" alt="Four buzzers, blue was first">
+<img src="images/quiz-cue.webp" width="48%" alt="The host's screen with the answer on it">
+</p>
+
+**The hard part.** The hall must see the question and must not see the answer, and there is no server to keep two screens in step. So the projector and the host get a window each, and the windows talk to each other inside the browser. The board owns the truth. The host's screen only asks.
+
+- **My part:** frontend and UI/UX design, on my own project
+- **Built with:** React, TypeScript, Vite, hand-written CSS
+- **See it:** [open the app](https://sajiloquiz.vercel.app) · [full working](https://arundada9000.vercel.app/work/sajilo-quiz)
+
+---
+
+## SajiloQR
+
+**Q. Can a QR code look like it is from Palpa?**
+
+A QR code and a woven cloth are both a grid of dark and light. So this one is a loom, with patterns from Dhaka cloth. Ten kinds of code, a scanner that shows where a link goes before you open it, and codes that never expire because there is nothing behind them to expire.
+
+![A red and cream QR code hanging on a loom](images/sajiloqr-make.webp)
+
+<p>
+<img src="images/sajiloqr-moth.webp" width="70%" alt="The moth test, a QR code with holes that still reads">
+<img src="images/sajiloqr-phone.webp" width="20%" alt="Making a code on a phone">
+</p>
+
+**The hard part.** Pretty QR codes often don't scan. So every design is read back at three sizes before you download it, and you are told the smallest size to print. The moth test shows the same thing the fun way: moths eat a real code until it gives up.
+
+- **My part:** frontend and UI/UX design, on my own project
+- **Built with:** HTML, CSS and JavaScript, uqr, jsQR
+- **See it:** [make one](https://sajiloqr.vercel.app) · [full working](https://arundada9000.vercel.app/work/easy-qr-create)
 
 ---
 
@@ -84,24 +171,24 @@ Type "call mum tomorrow at 6pm" and Dot, who is an orange circle, works out the 
 
 ---
 
-## Sajilo Quiz
+## EasyStack
 
-**Q. How do you run a live quiz with no connection in the hall?**
+**Q. What is a stack, really?**
 
-The whole quiz night runs from one laptop. Teams call a number, you open the card, somebody buzzes, you give the points. After the first visit it never asks for the internet again.
+It is the ring toy you had as a baby. The last ring on is the first ring off, and that is the whole chapter. Drag the rings, try to steal the bottom one, then watch recursion pile up on the same peg.
 
-![The question board, thirty number cards on a green cloth](images/quiz-board.webp)
+![The front page, six painted rings on a peg](images/easystack-home.webp)
 
 <p>
-<img src="images/quiz-buzzers.webp" width="48%" alt="Four buzzers, blue was first">
-<img src="images/quiz-cue.webp" width="48%" alt="The host's screen with the answer on it">
+<img src="images/easystack-callstack.webp" width="70%" alt="Fibonacci calls stacked as rings beside the code">
+<img src="images/easystack-hanoi.webp" width="20%" alt="Tower of Hanoi on a phone">
 </p>
 
-**The hard part.** The hall must see the question and must not see the answer, and there is no server to keep two screens in step. So the projector and the host get a window each, and the windows talk to each other inside the browser. The board owns the truth. The host's screen only asks.
+**The hard part.** The call stack viewer used to cheat: it replayed a script I had written by hand. Now it runs the program for real, and you can step backwards through it too.
 
 - **My part:** frontend and UI/UX design, on my own project
-- **Built with:** React, TypeScript, Vite, hand-written CSS
-- **See it:** [open the app](https://sajiloquiz.vercel.app) · [full working](https://arundada9000.vercel.app/work/sajilo-quiz)
+- **Built with:** HTML, CSS and JavaScript, no packages at all
+- **See it:** [push something](https://easystack.netlify.app) · [full working](https://arundada9000.vercel.app/work/stack-visualizer)
 
 ---
 
@@ -118,22 +205,6 @@ Twenty folders, three hosts, zero memory. ProjectShelf remembers where every pro
 - **My part:** frontend and UI/UX design, on my own project
 - **Built with:** Next.js, TypeScript, IndexedDB
 - **See it:** [open the shelf](https://sideprojectshelf.vercel.app) · [full working](https://arundada9000.vercel.app/work/project-shelf)
-
----
-
-## MakeSense
-
-**Q. Will this business idea lose money?**
-
-Put in your prices, costs and customers. It works out profit, break-even, runway and tax, then shows what happens if you were too optimistic. Nothing leaves your device.
-
-![Cash flow for a sample business](images/makesense-cashflow.webp)
-
-**The hard part.** Making the numbers agree with each other. My first version was a pile of calculators that contradicted themselves. The second used normal JavaScript numbers and the cents went missing. Now there is one model that every screen reads from, and decimal arithmetic all the way through.
-
-- **My part:** frontend and UI/UX design, on my own project
-- **Built with:** Next.js, TypeScript, Zustand, Dexie, decimal.js
-- **See it:** [makesensebusiness.vercel.app](https://makesensebusiness.vercel.app) · [full working](https://arundada9000.vercel.app/work/makesense)
 
 ---
 
