@@ -2,7 +2,7 @@
 
 Games and tools I built when class was out.
 
-Nobody asked for any of these. They are all free, none of them wants an account, and most of them still work when the internet doesn't. The code lives in private repos, so here are the screenshots, the links, and the part that was hard. The homework is in [exercises](https://github.com/arundada9000/exercises).
+Nobody asked for any of these. They are all free, none of them wants an account, and most of them still work when the internet doesn't. Most of the code lives in private repos, so here are the screenshots, the links, and the part that was hard. Where the code is open to read, there is a link. The homework is in [exercises](https://github.com/arundada9000/exercises).
 
 **Games**
 
@@ -10,15 +10,19 @@ Nobody asked for any of these. They are all free, none of them wants an account,
 | --- | --- |
 | [Easy Lights Out](#easy-lights-out) | What is left to rebuild in a puzzle from 1995? |
 | [PathPilot](#pathpilot) | Where does `../../` actually go? |
+| [EasyFlipping](#easyflipping) | What if you already know, and only need a coin to tell you? |
 | [Easy Minesweeper](#easy-minesweeper) | What does a minesweeper with a teacher look like? |
 
 **Tools**
 
 | Open | The question it started from |
 | --- | --- |
+| [Plantify](#plantify) | Can an app be happy that you left? |
 | [MakeSense](#makesense) | Will this business idea lose money? |
+| [SajiloCloud](#sajilocloud) | Why does a file leave the country to reach the kitchen? |
 | [Sajilo Quiz](#sajilo-quiz) | How do you run a live quiz with no connection in the hall? |
 | [SajiloQR](#sajiloqr) | Can a QR code look like it is from Palpa? |
+| [Sajilo Store](#sajilo-store) | What happens when you ask a website for the last price? |
 | [DoTo](#doto) | Can a to-do list understand what you mean? |
 | [EasyStack](#easystack) | What is a stack, really? |
 | [ProjectShelf](#projectshelf) | Where did I put that repo from March? |
@@ -65,6 +69,27 @@ Type a file path and a paper plane flies it. Get it wrong and the plane lands in
 
 ---
 
+## EasyFlipping
+
+**Q. What if you already know, and only need a coin to tell you?**
+
+Strike "momo" on one side and "chowmein" on the other, and toss. Sikka, who is a red panda, puts her paw on the result and asks which one you were hoping for. There is also a board for every toss, a few games against her, and a lab where a million coins fall at once.
+
+![A copper coin on a green table, showing the panda's tail](images/easyflipping-tails.webp)
+
+<p>
+<img src="images/easyflipping-paw.webp" width="70%" alt="Sikka's paw covering the result">
+<img src="images/easyflipping-coins.webp" width="20%" alt="Six coins on a phone">
+</p>
+
+**The hard part.** Making it look like physics without letting physics choose. One random bit decides the side before the coin leaves the table. Then the flight is worked out backwards, so it always ends on that side however hard you flick it. The first version let you press twice in mid-air and counted both.
+
+- **My part:** frontend and UI/UX design, on my own project
+- **Built with:** HTML, CSS and JavaScript, WebGL, no packages at all
+- **See it:** [toss one](https://easyflipping.netlify.app) · [read the code](https://github.com/arundada9000/Flip-a-Coin) · [full working](https://arundada9000.vercel.app/work/flip-a-coin)
+
+---
+
 ## Easy Minesweeper
 
 **Q. What does a minesweeper with a teacher look like?**
@@ -86,6 +111,28 @@ The mines are asleep under a quilt. Wake one, and the game goes back to the mome
 
 ---
 
+## Plantify
+
+**Q. Can an app be happy that you left?**
+
+Plant a seed, set a time, put the phone face down. When you come back there is a jacaranda. Twelve plants, all from Nepal, and the light in the sky matches the light outside your window. Stop early and the plant stays the size it got to. It doesn't die, and nobody is upset with you.
+
+![The front page, a sunflower in front of the hills](images/plantify-home.webp)
+
+<p>
+<img src="images/plantify-dusk.webp" width="70%" alt="A jacaranda growing at dusk with 11:46 on the clock">
+<img src="images/plantify-garden.webp" width="20%" alt="The garden on a phone, one terrace for each week">
+</p>
+
+**The hard part.** Remembering. The hackathon version forgot your whole garden if you refreshed, and its clock ran slow in a background tab, which is exactly where a focus timer spends its life. Both are fixed, and there are tests on the timer, the streaks and the links you send to friends.
+
+- **My part:** design and code for version 2, frontend for version 1
+- **Team:** version 1 was made at Nepathon 2025 with Aayush Chapagain, Bibek Bhusal and Bal Gobind Chaudhary
+- **Built with:** Next.js, TypeScript, plants drawn in code, Web Audio
+- **See it:** [plant something](https://growplantify.vercel.app) · [read the code](https://github.com/arundada9000/Plantify) · [full working](https://arundada9000.vercel.app/work/plantify)
+
+---
+
 ## MakeSense
 
 **Q. Will this business idea lose money?**
@@ -104,6 +151,27 @@ Start with a tea shop. Move the price, the cups and the rent, and it tells you w
 - **My part:** frontend and UI/UX design, on my own project
 - **Built with:** Next.js, TypeScript, Zustand, Dexie, decimal.js
 - **See it:** [count something](https://makesensebusiness.vercel.app) · [full working](https://arundada9000.vercel.app/work/makesense)
+
+---
+
+## SajiloCloud
+
+**Q. Why does a file leave the country to reach the kitchen?**
+
+Run it on one computer and everybody on the Wi-Fi gets a washing line. Peg a file on it, take it down somewhere else, or throw it straight at one person's screen. Load-shedding of the internet kind doesn't bother it, because it never uses any.
+
+![Files hanging from ropes above a town, folders drawn as woven bags](images/sajilocloud-line.webp)
+
+<p>
+<img src="images/sajilocloud-sheet.webp" width="48%" alt="Several people drawing on one sheet">
+<img src="images/sajilocloud-night.webp" width="48%" alt="The same line at night">
+</p>
+
+**The hard part.** Finding out how polite version 1 was. Ask it nicely and it handed over its own settings, admin key and all. Now every address is checked against the shared folder, there is no built-in key, and an uploaded web page opens in a sandbox. If you ran the old one, update it and change your key.
+
+- **My part:** all of it, on my own project
+- **Built with:** Python, websockets, plain JavaScript and CSS
+- **See it:** it lives in your house, so there is no link to open · [read the code](https://github.com/arundada9000/python-home-server) · [full working](https://arundada9000.vercel.app/work/python-home-server)
 
 ---
 
@@ -146,6 +214,27 @@ A QR code and a woven cloth are both a grid of dark and light. So this one is a 
 - **My part:** frontend and UI/UX design, on my own project
 - **Built with:** HTML, CSS and JavaScript, uqr, jsQR
 - **See it:** [make one](https://sajiloqr.vercel.app) · [full working](https://arundada9000.vercel.app/work/easy-qr-create)
+
+---
+
+## Sajilo Store
+
+**Q. What happens when you ask a website for the last price?**
+
+Sahuji thinks about it. He is the shopkeeper, he has moods, and he will come down a little. The shop has a rolling shutter for a header, a cloth jhola for a cart and a bill you tear off and send on WhatsApp. 76 things on the shelves, and a search that knows what "headphones under 25k" means.
+
+![The shop front, with Sahuji behind the counter](images/sajilostore-front.webp)
+
+<p>
+<img src="images/sajilostore-shelves.webp" width="70%" alt="The shelves, with price tags on strings">
+<img src="images/sajilostore-haggle.webp" width="20%" alt="Haggling over an electric guitar">
+</p>
+
+**The hard part.** Throwing things out. It started as a landing page template, and the template had star ratings and customer counts that nobody had earned. Those went, and so did three libraries. What is left runs on Next.js, React and Tailwind, and the movement, icons and sounds are written by hand.
+
+- **My part:** design and code for this version. The template before it was made with teammates at Sajilo Digital
+- **Built with:** Next.js, React, TypeScript, Tailwind CSS
+- **See it:** [go in](https://static-landing-page-template.vercel.app) · [read the code](https://github.com/arundada9000/Static-Landing-Page-Template-) · [full working](https://arundada9000.vercel.app/work/static-template)
 
 ---
 
@@ -226,4 +315,4 @@ Practice for the Computer Operator exam: 345 questions across 17 topics. The moc
 
 Found a bug, or beat the Street in Easy Lights Out? Tell me: [arunneupane0000@gmail.com](mailto:arunneupane0000@gmail.com). More of my work is in [my notebook](https://arundada9000.vercel.app/work).
 
-<sub>© 2026 Arun Neupane. Screenshots belong to their projects.</sub>
+<sub>© 2026 to 2027 Arun Neupane. Screenshots belong to their projects.</sub>
