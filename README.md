@@ -18,9 +18,12 @@ Nobody asked for any of these. They are all free, none of them wants an account,
 | Open | The question it started from |
 | --- | --- |
 | [Plantify](#plantify) | Can an app be happy that you left? |
+| [Halfpan](#halfpan) | What color is that boat? |
 | [MakeSense](#makesense) | Will this business idea lose money? |
 | [SajiloCloud](#sajilocloud) | Why does a file leave the country to reach the kitchen? |
+| [Command Deck](#command-deck) | How do you undo a commit, again? |
 | [Sajilo Quiz](#sajilo-quiz) | How do you run a live quiz with no connection in the hall? |
+| [Prompt Architect](#prompt-architect) | What did you forget to tell the AI? |
 | [SajiloQR](#sajiloqr) | Can a QR code look like it is from Palpa? |
 | [Sajilo Store](#sajilo-store) | What happens when you ask a website for the last price? |
 | [DoTo](#doto) | Can a to-do list understand what you mean? |
@@ -133,6 +136,27 @@ Plant a seed, set a time, put the phone face down. When you come back there is a
 
 ---
 
+## Halfpan
+
+**Q. What color is that boat?**
+
+Open a picture, touch the boat, and you have its code, its lighter and darker sisters, and a tin to keep them in. There is a daily game too: copy today's color with five pots of paint and six looks. Your picture stays on your device.
+
+![A watercolor tin with Phewa lake in the lid and six pans below](images/halfpan-home.webp)
+
+<p>
+<img src="images/halfpan-studio.webp" width="70%" alt="The loupe over the lake, reading one pixel">
+<img src="images/halfpan-match.webp" width="20%" alt="Match the Pan on a phone, at 94 percent">
+</p>
+
+**The hard part.** Finding the main colors of a picture without losing the best one. Average everything and a small red boat drowns in a big grey lake. So small strong colors get a louder vote, and every color it returns is a real pixel from your picture. The first version, Chroma, rounded them and sometimes handed you a color that wasn't there.
+
+- **My part:** all of it, on my own project
+- **Built with:** Next.js, TypeScript, color math written by hand
+- **See it:** [pick a color](https://easycolorpicker.vercel.app) · [read the code](https://github.com/arundada9000/color-picker) · [full working](https://arundada9000.vercel.app/work/halfpan)
+
+---
+
 ## MakeSense
 
 **Q. Will this business idea lose money?**
@@ -175,6 +199,27 @@ Run it on one computer and everybody on the Wi-Fi gets a washing line. Peg a fil
 
 ---
 
+## Command Deck
+
+**Q. How do you undo a commit, again?**
+
+1,946 commands and shortcuts, each on its own punch card. Search the way you would ask a friend, type your branch name into the gap, copy. Stack a few cards and it writes you a script for bash or PowerShell.
+
+![Typing git status, with each letter punched into a large card](images/commanddeck-home.webp)
+
+<p>
+<img src="images/commanddeck-job.webp" width="70%" alt="Three Git cards and the PowerShell script they make">
+<img src="images/commanddeck-phone.webp" width="20%" alt="Searching for undo commit on a phone">
+</p>
+
+**The hard part.** Being right 1,946 times. When I went back over it, the count beside most tools was wrong, some articles had the shortcuts wrong, and a few cards could delete your work without a word about it. Now the numbers come from the data, and the dangerous cards say they are dangerous. The holes are right too. You can read them, if you have an evening.
+
+- **My part:** all of it, on my own project
+- **Built with:** HTML, CSS and JavaScript, no framework, and one Node script that writes the pages
+- **See it:** [open the deck](https://easycommands.vercel.app) · [read the code](https://github.com/arundada9000/commands) · [full working](https://arundada9000.vercel.app/work/command-deck)
+
+---
+
 ## Sajilo Quiz
 
 **Q. How do you run a live quiz with no connection in the hall?**
@@ -193,6 +238,27 @@ The whole quiz night runs from one laptop. Teams call a number, you open the car
 - **My part:** frontend and UI/UX design, on my own project
 - **Built with:** React, TypeScript, Vite, hand-written CSS
 - **See it:** [open the app](https://sajiloquiz.vercel.app) · [full working](https://arundada9000.vercel.app/work/sajilo-quiz)
+
+---
+
+## Prompt Architect
+
+**Q. What did you forget to tell the AI?**
+
+Tick what your app needs and it writes the instructions for Claude, Cursor or whichever robot you hired. It also draws a house while you tick. Skip a section and that part of the house is missing, which is hard to ignore.
+
+![The builder, with a cutaway house, a list of requirements and the prompt on yellow paper](images/promptarchitect-house.webp)
+
+<p>
+<img src="images/promptarchitect-punchlist.webp" width="70%" alt="The punch list, three things built and one missing">
+<img src="images/promptarchitect-drawer.webp" width="20%" alt="A drawer of starters on a phone">
+</p>
+
+**The hard part.** Requirements that argue. You can tick Pinia and React in the same plan, and an AI will politely try to build both. So there is an inspector who reads the plan first, points at the two that can't live together, and usually offers to fix it.
+
+- **My part:** all of it, on my own project
+- **Built with:** HTML, CSS and JavaScript, a house drawn in SVG, no packages
+- **See it:** [draw a plan](https://sajiloprompt.vercel.app) · [read the code](https://github.com/arundada9000/prompt) · [full working](https://arundada9000.vercel.app/work/prompt-architect)
 
 ---
 
