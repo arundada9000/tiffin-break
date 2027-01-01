@@ -171,7 +171,7 @@ Run it on one computer and everybody on the Wi-Fi gets a washing line. Peg a fil
 
 - **My part:** all of it, on my own project
 - **Built with:** Python, websockets, plain JavaScript and CSS
-- **See it:** it lives in your house, so there is no link to open · [read the code](https://github.com/arundada9000/python-home-server) · [full working](https://arundada9000.vercel.app/work/python-home-server)
+- **See it:** [the website and guides](https://arundada9000.github.io/python-home-server/) (the app itself lives in your house) · [read the code](https://github.com/arundada9000/python-home-server) · [full working](https://arundada9000.vercel.app/work/python-home-server)
 
 ---
 
